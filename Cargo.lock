@@ -334,8 +334,8 @@ dependencies = [
 
 [[package]]
 name = "cl3"
-version = "0.13.0"
-source = "git+https://github.com/kenba/cl3?branch=develop#4da03b19d19ce2ca735e09dc5e2a1bcfa133beff"
+version = "0.13.1"
+source = "git+https://github.com/kenba/cl3?branch=develop#9e2cdd8f34f09abfe49a8c2718ac58f1f762ae61"
 dependencies = [
  "dlopen2",
  "libc",
