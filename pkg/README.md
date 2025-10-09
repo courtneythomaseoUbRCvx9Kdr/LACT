@@ -13,3 +13,5 @@ Generated packages will be placed in `pkg/output`.
 # Flatpak
 
 See [here](../flatpak/README.md) for Flatpak information.
+
+<!-- Auto-update: 2025-10-10T02:18:19.839485 -->
