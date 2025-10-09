@@ -6,5 +6,5 @@ edition = "2021"
 [dependencies]
 lact-client = { path = "../lact-client" }
 lact-schema = { path = "../lact-schema", features = ["args"] }
-anyhow = "1.0.79"
+anyhow = "1.0.100"
 tokio = { workspace = true, features = ["rt"] }
