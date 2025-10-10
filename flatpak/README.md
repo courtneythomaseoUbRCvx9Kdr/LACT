@@ -41,3 +41,5 @@ The service uses [flatbox](github.com/ilya-zlobintsev/flatbox) in order to creat
 
 This approach allows the service to avoid any dependence on system libraries and commands for its functionality. The only exception are distro-specific commands for AMD overdrive setup.
 
+
+<!-- Auto-update: 2025-10-10T19:20:42.178815 -->
